@@ -76,40 +76,41 @@
 
 ```
 EFI/OC/Kexts/
-├── Lilu.kext                   ✅ 内核补丁框架
-├── VirtualSMC.kext             ✅ SMC 模拟
-├── WhateverGreen.kext          ✅ GPU 补丁
-├── AppleALC.kext               ✅ 声卡驱动
-├── VoodooI2C.kext              ✅ I2C 控制器
-├── VoodooI2CHID.kext           ✅ I2C HID 触控板
-├── VoodooPS2Controller.kext    ✅ PS/2 键盘
-├── USBPorts.kext               ✅ USB 定制映射
-├── SMCBatteryManager.kext      ✅ 电池传感器
-├── SMCProcessor.kext           ✅ CPU 传感器
-├── SMCSuperIO.kext             ✅ 风扇/温度
-├── SMCLightSensor.kext         ✅ 环境光传感器
-├── BrightnessKeys.kext         ✅ 亮度按键
-├── ECEnabler.kext              ✅ 嵌入式控制器
-├── Sinetek-rtsx.kext           ✅ SD 读卡器
-└── RestrictEvents.kext         ✅ 事件限制
+├── Lilu.kext           ✅
+├── VirtualSMC.kext           ✅
+├── WhateverGreen.kext           ✅
+├── AppleALC.kext           ✅
+├── AirportItlwm.kext           ✅
+├── IntelBluetoothFirmware.kext           ✅
+├── IntelBTPatcher.kext           ✅
+├── BlueToolFixup.kext           ✅
+├── USBToolBox.kext           ✅
+├── UTBMap.kext           ✅
+├── VoodooI2C.kext           ✅
+├── VoodooI2CHID.kext           ✅
+├── VoodooPS2Controller.kext           ✅
+├── BrightnessKeys.kext           ✅
+├── SMCBatteryManager.kext           ✅
+├── SMCProcessor.kext           ✅
+├── SMCSuperIO.kext           ✅
+├── SMCLightSensor.kext           ✅
+├── RestrictEvents.kext           ✅
+├── Sinetek-rtsx.kext           ✅
+└── NVMeFix.kext           ✅
 ```
-
 ### SSDT 热补丁
 
 ```
 EFI/OC/ACPI/
-├── SSDT-PLUG.aml       ✅ CPU 电源管理 (XCPM)
-├── SSDT-EC.aml         ✅ EC 仿冒 (Kaby Lake 必需)
-├── SSDT-PNLF.aml       ✅ 背光控制
-├── SSDT-USBX.aml       ✅ USB 电源属性
-├── SSDT-SBUS.aml       ✅ SMBus 支持
-├── SSDT-MCHC.aml       ✅ MCHC 仿冒
-├── SSDT-HPET.aml       ✅ HPET IRQ 修复
-├── SSDT-RTC0.aml       ✅ RTC 兼容性
-├── SSDT-GPI0.aml       ✅ GPIO 补丁
-└── SSDT-ALS0.aml       ✅ 环境光传感器
+├── SSDT-PLUG.aml       ✅
+├── SSDT-EC.aml       ✅
+├── SSDT-PNLF.aml       ✅
+├── SSDT-SBUS.aml       ✅
+├── SSDT-MCHC.aml       ✅
+├── SSDT-GPI0.aml       ✅
+├── SSDT-ALS0.aml       ✅
+└── SSDT-XOSI.aml       ✅
 ```
-
 ---
 
 ## 🚀 快速开始
